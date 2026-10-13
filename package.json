@@ -1,40 +1,41 @@
 {
   "name": "aaishika",
   "version": "1.0.4",
-  "description": "Aaishika’s Introduction on Terminal.",
-  "exports": "./index.js",
+  "description": "A hello from Aaishika and a few GitHub rabbit holes.",
   "bin": {
     "aaishika": "./bin/index.js"
   },
   "type": "module",
   "scripts": {
-    "prepublish": "npm run build",
-    "build": "node build.js",
-    "dev": "npm run build && node ./bin/card.js",
-    "lint": "standard"
+    "dev": "node ./bin/index.js",
+    "test": "node test/cli.js",
+    "prepublishOnly": "npm test"
+  },
+  "engines": {
+    "node": ">=20"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/aaishikasb/npx-aaishika"
   },
   "keywords": [
-    "business",
+    "cli",
     "aaishika",
     "aaishika-s-bhattacharya",
     "aaishikasb",
-    "npm card",
-    "npx-card",
-    "npx business card"
+    "github",
+    "discovery",
+    "npx"
   ],
   "author": "aaishikasb",
   "license": "MIT",
   "files": [
-    "bin/index.js"
+    "bin/"
   ],
   "bugs": {
     "url": "https://github.com/aaishikasb/npx-aaishika/issues"
   },
-  "homepage": "https://github.com/aaishikasb/aaishikasb#readme",
+  "homepage": "https://links.aaishika.com",
   "dependencies": {
     "boxen": "^7.1.0",
     "chalk": "^5.3.0"
